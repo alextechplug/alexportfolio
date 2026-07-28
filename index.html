@@ -1,0 +1,641 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Alexandria Smith — Senior Solutions Engineer</title>
+  <meta name="description" content="Senior Solutions Engineer with 4+ years turning complex cloud technology into measurable business outcomes. Salesforce · Atlanta, GA." />
+
+  <!-- Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,600;0,9..144,700;1,9..144,400;1,9..144,600&family=DM+Sans:ital,wght@0,300;0,400;0,500;0,600;1,300&family=DM+Mono:wght@400;500&display=swap" rel="stylesheet" />
+
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+
+  <!-- ══════════════════════════════════════
+       NAV
+  ═══════════════════════════════════════ -->
+  <nav id="site-nav" role="navigation" aria-label="Main">
+    <div class="nav-inner">
+      <a class="nav-logo" href="#hero">AS</a>
+
+      <ul class="nav-links" id="nav-links" role="list">
+        <li><a href="#why-me">Why me</a></li>
+        <li><a href="#about-me">About</a></li>
+        <li><a href="#the-latest">The Latest</a></li>
+        <li><a href="#my-pov">My POV</a></li>
+        <li><a href="#my-work">How I work</a></li>
+        <li><a href="mailto:smith.alexandria@salesforce.com" class="nav-cta">Say hello</a></li>
+      </ul>
+
+      <button
+        class="nav-hamburger"
+        id="nav-hamburger"
+        aria-controls="nav-links"
+        aria-expanded="false"
+        aria-label="Toggle menu"
+      >
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </nav>
+
+
+  <!-- ══════════════════════════════════════
+       HERO
+  ═══════════════════════════════════════ -->
+  <section id="hero">
+    <div class="container">
+      <div class="hero-inner">
+        <!-- Swap src for a real photo; initials show as fallback via CSS -->
+        <img class="hero-photo" src="headshot.jpg" alt="Alexandria Smith" />
+
+        <span class="hero-eyebrow">Senior Solutions Engineer</span>
+
+        <h1 class="hero-name">Alexandria Smith</h1>
+
+        <p class="hero-tagline">
+          Making the most complex technology feel
+          <em>obvious</em> — and simple.
+        </p>
+
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#why-me">See my work</a>
+          <a class="btn btn-ghost" href="mailto:smith.alexandria@salesforce.com">Get in touch</a>
+        </div>
+      </div>
+    </div>
+
+    <div class="hero-scroll-hint" aria-hidden="true">
+      <svg class="scroll-arrow" viewBox="0 0 24 24">
+        <polyline points="6 9 12 15 18 9"/>
+      </svg>
+    </div>
+  </section>
+
+
+  <!-- ══════════════════════════════════════
+       PAGE 1 — WHY ME
+  ═══════════════════════════════════════ -->
+  <section id="why-me">
+    <div class="container">
+
+      <header class="section-header reveal">
+        <span class="section-eyebrow">Page 01</span>
+        <h2 class="section-title">Why me?</h2>
+      </header>
+
+      <div class="why-statement">
+        <blockquote class="why-quote reveal reveal-delay-1">
+          I'm a Senior Solutions Engineer that takes the most complex technology
+          in the market and makes it feel obvious &amp; simple.
+        </blockquote>
+
+        <p class="why-sub reveal reveal-delay-2">
+          I bridge the gap between what's technically possible and what actually
+          resonates with the people who have to use it every day.
+        </p>
+
+        <div class="why-tags reveal reveal-delay-3">
+          <span class="tag">Cloud Solution Architecture</span>
+          <span class="tag">Generative AI &amp; Agentforce</span>
+          <span class="tag">Data Cloud / Data 360</span>
+          <span class="tag">Executive Storytelling</span>
+          <span class="tag">GTM Strategy</span>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+
+  <!-- ══════════════════════════════════════
+       PHOTO CAROUSEL
+  ═══════════════════════════════════════ -->
+  <section id="photo-carousel" aria-label="Photo gallery">
+    <div class="photo-marquee-track">
+      <div class="photo-marquee-inner">
+
+        <div class="photo-slide">
+          <img src="photo-film-set.jpg" alt="Alexandria on a film set" />
+        </div>
+        <div class="photo-slide">
+          <img src="photo-dreamforce.jpg" alt="Alexandria at Dreamforce" />
+        </div>
+        <div class="photo-slide photo-slide--top">
+          <img src="photo-filming.jpg" alt="Alexandria being filmed" />
+        </div>
+        <div class="photo-slide photo-slide--hemoglowbin">
+          <img src="photo-hemoglowbin.jpg" alt="Alexandria speaking at a Hemoglowbin event" />
+        </div>
+        <div class="photo-slide">
+          <img src="photo-agentforce.jpg" alt="Alexandria at an Agentforce workshop" />
+        </div>
+        <div class="photo-slide photo-slide--top">
+          <img src="photo-directors-chair.jpg" alt="Alexandria in a director's chair" />
+        </div>
+
+        <!-- Duplicate for seamless loop -->
+        <div class="photo-slide" aria-hidden="true">
+          <img src="photo-film-set.jpg" alt="" />
+        </div>
+        <div class="photo-slide" aria-hidden="true">
+          <img src="photo-dreamforce.jpg" alt="" />
+        </div>
+        <div class="photo-slide photo-slide--top" aria-hidden="true">
+          <img src="photo-filming.jpg" alt="" />
+        </div>
+        <div class="photo-slide photo-slide--hemoglowbin" aria-hidden="true">
+          <img src="photo-hemoglowbin.jpg" alt="" />
+        </div>
+        <div class="photo-slide" aria-hidden="true">
+          <img src="photo-agentforce.jpg" alt="" />
+        </div>
+        <div class="photo-slide photo-slide--top" aria-hidden="true">
+          <img src="photo-directors-chair.jpg" alt="" />
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+
+  <!-- ══════════════════════════════════════
+       ABOUT ME (new section)
+  ═══════════════════════════════════════ -->
+  <section id="about-me">
+
+    <!-- Pill toggle — full width, above the fold -->
+    <div class="about-toggle-bar">
+      <div class="about-toggle" role="group" aria-label="View selector">
+        <button class="about-toggle-btn active" data-panel="panel-se">Alex the SE</button>
+        <button class="about-toggle-btn" data-panel="panel-beyond">Beyond the solutions</button>
+      </div>
+    </div>
+
+    <!-- ── Panel 1: Alex the SE ───────────────────── -->
+    <div class="about-panel visible" id="panel-se">
+
+      <!-- Centered hero area -->
+      <div class="about-hero reveal">
+        <h2 class="about-hero-title">The SE Behind<br>the Solutions</h2>
+        <div class="about-hero-photo">
+          <img src="about-se.jpg" alt="Alexandria Smith" />
+        </div>
+        <p class="about-hero-greeting">Hi, I'm Alexandria</p>
+        <p class="about-hero-bio">
+          <strong>Over the past 4+ years</strong>, I've turned complex cloud technology into measurable
+          business outcomes — supporting 10+ AEs across 1,000+ accounts and driving
+          $3M+ in ACV across Sales Cloud, Service Cloud, Data Cloud, and Agentforce.
+          I operate at the intersection of technical depth and executive trust.
+          I build institutions, not just pipelines.
+        </p>
+      </div>
+
+      <!-- Auto-scrolling testimonial marquee -->
+      <div class="marquee-track" aria-label="What people say">
+        <!-- Two identical sets so the loop is seamless -->
+        <div class="marquee-inner">
+
+          <div class="exp-card">
+            <p class="exp-quote">"Her technical discovery and facilitation were incredibly strong. The way she guided the conversation made it easy to surface the opportunity and position Agentforce in a way that immediately resonated. Truly appreciate your thoughtful discovery and partnership — it created real momentum."</p>
+            <p class="exp-attr">— Lacey Johnson · Salesforce</p>
+          </div>
+
+          <div class="exp-card">
+            <p class="exp-quote">"Amazing work driving this AI webinar forward and putting it together for our South customers. She hosted ~32 participants, 25 of them customers, and the crowd was engaging with questions throughout. Amazing work on this one."</p>
+            <p class="exp-attr">— Puja Naik · Salesforce</p>
+          </div>
+
+          <div class="exp-card">
+            <p class="exp-quote">"You absolutely crushed it. Your finesse for storytelling and explaining complex topics while sounding conversational and warm is such an art!"</p>
+            <p class="exp-attr">— Danni Hess · Salesforce</p>
+          </div>
+
+          <div class="exp-card">
+            <p class="exp-quote">"Alex just delivered an amazing full-house Agentforce demo — a legit 'Salesforce way to demo' masterclass. The storytelling was tight, the engagement from the customer was real. Hard work, persistence, and dedication in a demo."</p>
+            <p class="exp-attr">— Fabio Marzoa · Salesforce</p>
+          </div>
+
+          <div class="exp-card">
+            <p class="exp-quote">"I watched this recording and OH MY — what a natural!! Just incredible. Great job!"</p>
+            <p class="exp-attr">— Grace Izard · Salesforce</p>
+          </div>
+
+          <!-- Duplicate set for seamless loop -->
+          <div class="exp-card" aria-hidden="true">
+            <p class="exp-quote">"Her technical discovery and facilitation were incredibly strong. The way she guided the conversation made it easy to surface the opportunity and position Agentforce in a way that immediately resonated. Truly appreciate your thoughtful discovery and partnership — it created real momentum."</p>
+            <p class="exp-attr">— Lacey Johnson · Salesforce</p>
+          </div>
+
+          <div class="exp-card" aria-hidden="true">
+            <p class="exp-quote">"Amazing work driving this AI webinar forward and putting it together for our South customers. She hosted ~32 participants, 25 of them customers, and the crowd was engaging with questions throughout. Amazing work on this one."</p>
+            <p class="exp-attr">— Puja Naik · Salesforce</p>
+          </div>
+
+          <div class="exp-card" aria-hidden="true">
+            <p class="exp-quote">"You absolutely crushed it. Your finesse for storytelling and explaining complex topics while sounding conversational and warm is such an art!"</p>
+            <p class="exp-attr">— Danni Hess · Salesforce</p>
+          </div>
+
+          <div class="exp-card" aria-hidden="true">
+            <p class="exp-quote">"Alex just delivered an amazing full-house Agentforce demo — a legit 'Salesforce way to demo' masterclass. The storytelling was tight, the engagement from the customer was real. Hard work, persistence, and dedication in a demo."</p>
+            <p class="exp-attr">— Fabio Marzoa · Salesforce</p>
+          </div>
+
+          <div class="exp-card" aria-hidden="true">
+            <p class="exp-quote">"I watched this recording and OH MY — what a natural!! Just incredible. Great job!"</p>
+            <p class="exp-attr">— Grace Izard · Salesforce</p>
+          </div>
+
+        </div>
+      </div>
+
+    </div>
+
+    <!-- ── Panel 2: Beyond the solutions ───────────── -->
+    <div class="about-panel" id="panel-beyond">
+
+      <!-- Centered hero area -->
+      <div class="about-hero reveal">
+        <h2 class="about-hero-title">Beyond<br>The Solutions</h2>
+        <div class="about-hero-photo">
+          <img src="about-beyond.jpg" alt="Alexandria Smith" />
+        </div>
+        <p class="about-hero-greeting">Hi, I'm Alexandria</p>
+        <p class="about-hero-bio">
+          Before I was closing deals and building demos, I was building stories.
+          Filmmaker. Founder. Forever student. The through-line is the same:
+          find the human thread, earn the room, and leave things better than you found them.
+        </p>
+      </div>
+
+      <!-- Auto-scrolling cards -->
+      <div class="marquee-track" aria-label="Beyond the solutions">
+        <div class="marquee-inner">
+
+          <div class="exp-card">
+            <p class="exp-date">Always</p>
+            <h3 class="exp-title">Filmmaker &amp; Storyteller</h3>
+            <p class="exp-company">Social Impact Filmmaker</p>
+            <p class="exp-desc">Long before I was explaining cloud architecture to C-suites, I was telling stories through film. The instinct to find the human thread in a complex subject — that never left.</p>
+            <div class="exp-tags">
+              <span class="exp-tag">Documentary</span>
+              <span class="exp-tag">Social Impact</span>
+              <span class="exp-tag">Visual Storytelling</span>
+            </div>
+          </div>
+
+          <div class="exp-card">
+            <p class="exp-date">2022 — Present</p>
+            <h3 class="exp-title">Sickle Cell Advocacy</h3>
+            <p class="exp-company">Founder @ Hemoglowbin, Inc.</p>
+            <p class="exp-desc">Sickle cell disease is underfunded, under-researched, and too often overlooked. We launched the G.L.O.W. Fund, reached 1,000+ community members, and we're just getting started.</p>
+            <div class="exp-tags">
+              <span class="exp-tag">Health Equity</span>
+              <span class="exp-tag">501(c)(3)</span>
+              <span class="exp-tag">G.L.O.W. Fund</span>
+            </div>
+          </div>
+
+          <div class="exp-card">
+            <p class="exp-date">Now</p>
+            <h3 class="exp-title">Community &amp; Leadership</h3>
+            <p class="exp-company">Board Member, AIB · Delta Sigma Theta</p>
+            <p class="exp-desc">Board Member at Atlanta Interfaith Broadcasters. Proud member of Delta Sigma Theta Sorority, Inc. The most meaningful work is often quiet.</p>
+            <div class="exp-tags">
+              <span class="exp-tag">Board Leadership</span>
+              <span class="exp-tag">Delta Sigma Theta</span>
+              <span class="exp-tag">Media &amp; Broadcasting</span>
+            </div>
+          </div>
+
+          <!-- Duplicate set for seamless loop -->
+          <div class="exp-card" aria-hidden="true">
+            <p class="exp-date">Always</p>
+            <h3 class="exp-title">Filmmaker &amp; Storyteller</h3>
+            <p class="exp-company">Social Impact Filmmaker</p>
+            <p class="exp-desc">Long before I was explaining cloud architecture to C-suites, I was telling stories through film. The instinct to find the human thread in a complex subject — that never left.</p>
+            <div class="exp-tags">
+              <span class="exp-tag">Documentary</span>
+              <span class="exp-tag">Social Impact</span>
+              <span class="exp-tag">Visual Storytelling</span>
+            </div>
+          </div>
+
+          <div class="exp-card" aria-hidden="true">
+            <p class="exp-date">2022 — Present</p>
+            <h3 class="exp-title">Sickle Cell Advocacy</h3>
+            <p class="exp-company">Founder @ Hemoglowbin, Inc.</p>
+            <p class="exp-desc">Sickle cell disease is underfunded, under-researched, and too often overlooked. We launched the G.L.O.W. Fund, reached 1,000+ community members, and we're just getting started.</p>
+            <div class="exp-tags">
+              <span class="exp-tag">Health Equity</span>
+              <span class="exp-tag">501(c)(3)</span>
+              <span class="exp-tag">G.L.O.W. Fund</span>
+            </div>
+          </div>
+
+          <div class="exp-card" aria-hidden="true">
+            <p class="exp-date">Now</p>
+            <h3 class="exp-title">Community &amp; Leadership</h3>
+            <p class="exp-company">Board Member, AIB · Delta Sigma Theta</p>
+            <p class="exp-desc">Board Member at Atlanta Interfaith Broadcasters. Proud member of Delta Sigma Theta Sorority, Inc. The most meaningful work is often quiet.</p>
+            <div class="exp-tags">
+              <span class="exp-tag">Board Leadership</span>
+              <span class="exp-tag">Delta Sigma Theta</span>
+              <span class="exp-tag">Media &amp; Broadcasting</span>
+            </div>
+          </div>
+
+        </div>
+      </div>
+
+    </div>
+
+  </section>
+
+
+  <!-- ══════════════════════════════════════
+       THE LATEST
+  ═══════════════════════════════════════ -->
+  <section id="the-latest">
+    <div class="container">
+
+      <header class="section-header reveal">
+        <span class="section-eyebrow">Recent wins &amp; initiatives</span>
+        <h2 class="section-title">The Latest</h2>
+      </header>
+
+      <div class="latest-grid">
+
+        <div class="latest-card reveal reveal-delay-1">
+          <div class="latest-card-tag">AI Webinar</div>
+          <div class="latest-card-body">
+            <p class="latest-card-date">July 2026</p>
+            <h3 class="latest-card-title">AI Activation: Unlock Your Era</h3>
+            <p class="latest-card-desc">
+              Hosted a South Region AI webinar for ~32 attendees — 25 of them customers —
+              walking through how Agentforce and AI Coworker can immediately move the needle
+              for their businesses. Ran a live Agentforce for Sales demo for a top customer's
+              C-suite immediately after. The questions were real, the energy was high.
+            </p>
+            <a class="latest-card-link" href="https://drive.google.com/file/d/1DZD6bDycM9Fobwf4_MzSJy7OM8Qx0AGA/view" target="_blank" rel="noopener noreferrer">
+              Watch the recording
+              <svg viewBox="0 0 24 24" width="14" height="14" aria-hidden="true">
+                <circle cx="12" cy="12" r="10"/>
+                <polygon points="10 8 16 12 10 16 10 8"/>
+              </svg>
+            </a>
+          </div>
+        </div>
+
+        <div class="latest-card reveal reveal-delay-2">
+          <div class="latest-card-tag">Leadership</div>
+          <div class="latest-card-body">
+            <p class="latest-card-date">2026 · Ongoing</p>
+            <h3 class="latest-card-title">SE Forecast Calls: South Region</h3>
+            <p class="latest-card-desc">
+              Leading weekly SE forecast calls for the South Region — bringing the technical
+              perspective directly into deal strategy conversations. Helping SEs prioritize
+              opportunities, sharpen the pitch, and move deals forward with the right
+              solution fit at every stage.
+            </p>
+          </div>
+        </div>
+
+      </div>
+
+    </div>
+  </section>
+
+
+  <!-- ══════════════════════════════════════
+       MY POV
+  ═══════════════════════════════════════ -->
+  <section id="my-pov">
+    <div class="container">
+
+      <header class="section-header reveal">
+        <span class="section-eyebrow">Page 02</span>
+        <h2 class="section-title">My POV</h2>
+      </header>
+
+      <div class="pov-layout">
+
+        <!-- Left: perspective card with full ↔ brief toggle -->
+        <div class="pov-card" id="pov-card">
+          <div class="pov-card-header">
+            <span class="pov-card-label">Perspective</span>
+            <div class="pov-toggle" role="group" aria-label="Toggle summary length">
+              <span>Full</span>
+              <div class="toggle-track" id="pov-toggle-track" role="switch" aria-checked="false" tabindex="0">
+                <div class="toggle-thumb"></div>
+              </div>
+              <span id="pov-toggle-label">Brief</span>
+            </div>
+          </div>
+          <div class="pov-card-body">
+            <p class="pov-text-full">
+              The SE role has changed more in the last two years than any stretch
+              I can remember. We're not just demo-ers — we're translators,
+              storytellers, and forever students. Customers are asking harder
+              questions now: How fast can we implement? Where are the security
+              guardrails? Should we build or buy? The SEs who win aren't winning
+              on product knowledge alone — they're winning because they earn the
+              room before they ever open a slide.
+            </p>
+            <p class="pov-text-brief">
+              We're translators, storytellers,<br>and forever students.
+            </p>
+          </div>
+        </div>
+
+        <!-- Right: career timeline -->
+        <div class="pov-timeline reveal">
+
+          <div class="timeline-item">
+            <div class="timeline-dot current"></div>
+            <div class="timeline-content">
+              <p class="timeline-date">May 2022 — Present</p>
+              <p class="timeline-role">Senior Solutions Engineer</p>
+              <p class="timeline-company">Salesforce · Atlanta, GA</p>
+            </div>
+          </div>
+
+          <div class="timeline-item">
+            <div class="timeline-dot"></div>
+            <div class="timeline-content">
+              <p class="timeline-date">June 2022 — Present · Part-Time</p>
+              <p class="timeline-role">Founder &amp; President</p>
+              <p class="timeline-company">Hemoglowbin, Inc. (501c3) · Atlanta, GA</p>
+            </div>
+          </div>
+
+          <div class="timeline-item">
+            <div class="timeline-dot"></div>
+            <div class="timeline-content">
+              <p class="timeline-date">Aug 2019 — May 2022</p>
+              <p class="timeline-role">Startup Program Specialist → Coordinator → Operations Associate</p>
+              <p class="timeline-company">ThinkBox Group · Washington, DC</p>
+            </div>
+          </div>
+
+          <div class="timeline-item">
+            <div class="timeline-dot"></div>
+            <div class="timeline-content">
+              <p class="timeline-date">May 2021 — Aug 2021</p>
+              <p class="timeline-role">Consultant · Professional Services</p>
+              <p class="timeline-company">MuleSoft</p>
+            </div>
+          </div>
+
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+
+  <!-- ══════════════════════════════════════
+       PAGE 3 — MY WORK
+  ═══════════════════════════════════════ -->
+  <section id="my-work">
+    <div class="container">
+
+      <header class="section-header reveal">
+        <span class="section-eyebrow">Page 03</span>
+        <h2 class="section-title">How I work</h2>
+      </header>
+
+      <!-- 4 C's -->
+      <div class="four-cs">
+
+        <div class="c-card reveal reveal-delay-1">
+          <div class="c-number">01</div>
+          <h3 class="c-title">Compassion</h3>
+          <p class="c-desc">
+            Every buyer has a real problem with real stakes. I show up to understand
+            it first — not to pitch.
+          </p>
+        </div>
+
+        <div class="c-card reveal reveal-delay-2">
+          <div class="c-number">02</div>
+          <h3 class="c-title">Clarity</h3>
+          <p class="c-desc">
+            I translate enterprise complexity into language that lands — with the
+            owner, the ops lead, and the skeptic in the room.
+          </p>
+        </div>
+
+        <div class="c-card reveal reveal-delay-3">
+          <div class="c-number">03</div>
+          <h3 class="c-title">Creativity</h3>
+          <p class="c-desc">
+            A great demo isn't a feature tour — it's a story. I build demos that
+            feel like the customer's business.
+          </p>
+        </div>
+
+        <div class="c-card reveal reveal-delay-4">
+          <div class="c-number">04</div>
+          <h3 class="c-title">Conviction</h3>
+          <p class="c-desc">
+            I believe in the solutions I bring to market. That shows up in how I
+            speak, how I listen, and how I follow through.
+          </p>
+        </div>
+
+      </div>
+
+      <!-- LinkedIn / Perspectives -->
+      <div>
+        <span class="perspectives-label">Perspectives</span>
+        <h3 class="perspectives-heading">Ideas I'm sharing publicly</h3>
+
+        <div class="posts-grid">
+
+          <a class="post-card" href="https://www.linkedin.com/feed/update/urn:li:activity:7486873142943170560/" target="_blank" rel="noopener noreferrer">
+            <div class="post-thumb post-thumb--img">
+              <img src="post-salesforce-headless.png" alt="Salesforce Headless 360 slide" />
+            </div>
+            <div class="post-body">
+              <p class="post-date">LinkedIn · July 2026</p>
+              <p class="post-title">SEs have evolved beyond demos — we're translators, storytellers, and students in the age of AI</p>
+              <span class="post-link">Read on LinkedIn <span aria-hidden="true">→</span></span>
+            </div>
+          </a>
+
+          <a class="post-card" href="https://www.linkedin.com/feed/update/urn:li:activity:7449922590808305664/" target="_blank" rel="noopener noreferrer">
+            <div class="post-thumb post-thumb--img post-thumb--headshot">
+              <img src="headshot.jpg" alt="Alexandria Smith" />
+            </div>
+            <div class="post-body">
+              <p class="post-date">LinkedIn · April 2026</p>
+              <p class="post-title">Three things at once: a board seat, an Agentforce workshop, and a nonprofit milestone</p>
+              <span class="post-link">Read on LinkedIn <span aria-hidden="true">→</span></span>
+            </div>
+          </a>
+
+          <a class="post-card" href="https://www.linkedin.com/feed/update/urn:li:activity:7450927825785819136/" target="_blank" rel="noopener noreferrer">
+            <div class="post-thumb post-thumb--img post-thumb--podium">
+              <img src="post-podium.png" alt="Alexandria speaking at a podium" />
+            </div>
+            <div class="post-body">
+              <p class="post-date">LinkedIn · April 2026</p>
+              <p class="post-title">Sickle cell disease is underfunded, under-researched, and too often overlooked — that changes with us</p>
+              <span class="post-link">Read on LinkedIn <span aria-hidden="true">→</span></span>
+            </div>
+          </a>
+
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+
+  <!-- ══════════════════════════════════════
+       FOOTER
+  ═══════════════════════════════════════ -->
+  <footer>
+    <div class="container">
+      <div class="footer-inner">
+
+        <p class="footer-name">Alexandria Smith</p>
+
+        <!-- Social icons -->
+        <nav class="social-icons" aria-label="Social links">
+
+          <!-- LinkedIn -->
+          <a class="social-icon" href="https://www.linkedin.com/in/alexandria-g-smith/" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn">
+            <svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true">
+              <path class="icon-linkedin" d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"/>
+              <rect class="icon-linkedin" x="2" y="9" width="4" height="12"/>
+              <circle class="icon-linkedin" cx="4" cy="4" r="2"/>
+            </svg>
+          </a>
+
+          <!-- Email -->
+          <a class="social-icon" href="mailto:smith.alexandria@salesforce.com" aria-label="Email">
+            <svg viewBox="0 0 24 24" aria-hidden="true">
+              <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/>
+              <polyline points="22,6 12,13 2,6"/>
+            </svg>
+          </a>
+
+        </nav>
+
+        <p class="footer-email">smith.alexandria@salesforce.com</p>
+        <p class="footer-copy">&copy; 2026 Alexandria Smith · Senior Solutions Engineer</p>
+
+      </div>
+    </div>
+  </footer>
+
+  <script src="nav.js" defer></script>
+</body>
+</html>
